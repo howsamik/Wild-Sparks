@@ -1,0 +1,16 @@
+{
+  "name": "wild-sparks",
+  "owner": {
+    "name": "@whysamik",
+    "url": "https://github.com/howsamik"
+  },
+  "description": "Installs Wild Sparks in Claude Code.",
+  "plugins": [
+    {
+      "name": "wild-sparks",
+      "source": "./",
+      "description": "Ideas you would not reach by asking for ideas: real random draws from a Zwicky box, 24 twist cards, and a ranked list that waits for your verdict.",
+      "license": "MIT"
+    }
+  ]
+}

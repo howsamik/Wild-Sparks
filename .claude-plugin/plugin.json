@@ -1,0 +1,18 @@
+{
+  "name": "wild-sparks",
+  "version": "1.0.0",
+  "description": "Ideas you would not reach by asking for ideas: real random draws from a Zwicky box, 24 twist cards, and a ranked list that waits for your verdict.",
+  "author": {
+    "name": "@whysamik",
+    "url": "https://github.com/howsamik"
+  },
+  "homepage": "https://github.com/howsamik/Wild-Sparks",
+  "repository": "https://github.com/howsamik/Wild-Sparks",
+  "license": "MIT",
+  "keywords": [
+    "ideas",
+    "brainstorming",
+    "creativity",
+    "morphological-box"
+  ]
+}
