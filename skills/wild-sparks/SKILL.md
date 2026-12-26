@@ -1,7 +1,7 @@
 ---
 name: wild-sparks
 description: "Use when the user asks for wild ideas or unexpected directions for a project, a Wild Sparks run, or to judge sparks that are waiting. Real random draws from a Zwicky box plus twist cards, ranked, parked in a tray until the user judges them."
-license: MIT
+license: GPL-3.0-only, see LICENSE.txt and NOTICE.txt
 metadata:
   author: "@whysamik"
 ---
